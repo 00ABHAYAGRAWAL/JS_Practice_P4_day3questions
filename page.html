@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 3 Tasks</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e3f2fd, #ffffff);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 90%;
+      max-width: 600px;
+    }
+
+    h1, p {
+      text-align: center;
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      background: #1976d2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #0d47a1;
+      transform: translateY(-2px);
+    }
+
+    #clock {
+      display: block;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #1976d2;
+    }
+
+    .section {
+      margin-bottom: 30px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Add Heading Section -->
+    <div class="section">
+      <div id="container"></div>
+      <button onclick="addHeading()">Add Heading</button>
+    </div>
+
+    <!-- First H1 Section -->
+    <div class="section">
+      <h1 id="first">Hello World</h1>
+      <button onclick="firstH1()">Get First H1 (check console)</button>
+    </div>
+
+    <!-- Clock Section -->
+    <div class="section">
+      <span id="clock"></span>
+      <button onclick="clock()">Current Time</button>
+    </div>
+
+    <!-- Replace Text Section -->
+    <div class="section">
+      <p id="Text">Hello World</p>
+      <button onclick="changeText()">Replace Text</button>
+    </div>
+
+    <!-- Hide Text Section -->
+    <div class="section">
+      <h1 id="text">Hello world</h1>
+      <button onclick="hideText()">Hide Text</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
